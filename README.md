@@ -13,4 +13,4 @@ The project is structured with a **backend** (model inference & APIs) and a **fr
 
 ---
 
-## 📂 Project Structure
+
